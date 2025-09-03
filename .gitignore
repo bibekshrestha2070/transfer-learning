@@ -1,0 +1,4 @@
+venv/
+class_indices.json
+resnet50_pets_finetuned.h5
+resnet50_pets.h5
